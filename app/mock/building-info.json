@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "name": "Universidad Surcolombiana",
+  "description": "",
+  "address": "Avenida Pastrana Borrero, Carrera 1 - Neiva, Huila, Colombia",
+  "location": {
+    "latitude": 2.941887748252334,
+    "longitude": -75.29872778793953
+  }
+}

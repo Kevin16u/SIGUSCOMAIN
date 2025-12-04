@@ -1,0 +1,270 @@
+[
+  {
+    "file": "floor-1.json",
+    "id": 10031,
+    "name": "PISO #31 - PISO ANDEN #4 - BLOQUE DE EDUCACION ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.2996597222222,
+      "minY": 2.94191916666667,
+      "maxX": -75.29847,
+      "maxY": 2.94232055555556
+    },
+    "area": 4.775412808591627e-7
+  },
+  {
+    "file": "floor-2.json",
+    "name": "Auditorio Olga Tony",
+    "type": "room",
+    "level_id": 2,
+    "bbox": {
+      "minX": -75.29966583333334,
+      "minY": 2.9419375000000003,
+      "maxX": -75.29809388888889,
+      "maxY": 2.9421397222222225
+    },
+    "area": 3.1788209876653747e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10033,
+    "name": "PISO #33 - PISO ANDEN #6 - RESTAURANTE ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3001747222222,
+      "minY": 2.9418175,
+      "maxX": -75.2997044444444,
+      "maxY": 2.94243555555556
+    },
+    "area": 2.9065779322173255e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10034,
+    "name": "PISO #34 - PISO ANDEN #7 - FAC. EDUCACION - ILEUSCO",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3006861111111,
+      "minY": 2.94190472222222,
+      "maxX": -75.3001877777778,
+      "maxY": 2.94241583333333
+    },
+    "area": 2.547037036920036e-7
+  },
+  {
+    "file": "floor-2.json",
+    "name": "PISO #34 - PISO ANDEN #7 - FAC. EDUCACION - ILEUSCO",
+    "type": "unit",
+    "level_id": 2,
+    "bbox": {
+      "minX": -75.3006861111111,
+      "minY": 2.94190472222222,
+      "maxX": -75.3001877777778,
+      "maxY": 2.94241583333333
+    },
+    "area": 2.547037036920036e-7
+  },
+  {
+    "file": "floor-3.json",
+    "name": "PISO #34 - PISO ANDEN #7 - FAC. EDUCACION - ILEUSCO",
+    "type": "unit",
+    "level_id": 3,
+    "bbox": {
+      "minX": -75.3006861111111,
+      "minY": 2.94190472222222,
+      "maxX": -75.3001877777778,
+      "maxY": 2.94241583333333
+    },
+    "area": 2.547037036920036e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10039,
+    "name": "PISO #39 - PISO ANDEN #12 - ECONOMIA ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3013586111111,
+      "minY": 2.94426916666667,
+      "maxX": -75.3007005555556,
+      "maxY": 2.94463944444444
+    },
+    "area": 2.4366334874139896e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10029,
+    "name": "PISO #29 - PISO ANDEN #2 - BIBLIOTECA ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.2983780555556,
+      "minY": 2.94157888888889,
+      "maxX": -75.2979938888889,
+      "maxY": 2.94211777777778
+    },
+    "area": 2.0702314816969127e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10037,
+    "name": "PISO #37 - PISO ANDEN #10 - FAC. INGENIERIA",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3011533333333,
+      "minY": 2.94285388888889,
+      "maxX": -75.3006605555556,
+      "maxY": 2.94322055555556
+    },
+    "area": 1.8068518516136712e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10032,
+    "name": "PISO #32 - PISO ANDEN #5 - JAIME GARZON",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.2996572222222,
+      "minY": 2.94232861111111,
+      "maxX": -75.2985663888889,
+      "maxY": 2.94247833333333
+    },
+    "area": 1.6332199073257945e-7
+  },
+  {
+    "file": "floor--9999.json",
+    "id": 89,
+    "type": "unit",
+    "bbox": {
+      "minX": -75.300164067,
+      "minY": 2.94207067799,
+      "maxX": -75.2997273167,
+      "maxY": 2.94242918153
+    },
+    "area": 1.5657652864504796e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10035,
+    "name": "PISO #35 - PISO ANDEN #8 - GIMNASIO 2",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3009458333333,
+      "minY": 2.94228222222222,
+      "maxX": -75.3007183333333,
+      "maxY": 2.94275583333333
+    },
+    "area": 1.0774652778146246e-7
+  },
+  {
+    "file": "floor-2.json",
+    "name": "Espacio Auditorio",
+    "type": "room",
+    "level_id": 2,
+    "bbox": {
+      "minX": -75.30134944444444,
+      "minY": 2.944295833333334,
+      "maxX": -75.30099777777778,
+      "maxY": 2.944586111111111
+    },
+    "area": 1.0208101851639349e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10038,
+    "name": "PISO #38 - PISO ANDEN #11 - FAC. INGENIERIA",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3010375,
+      "minY": 2.94290166666667,
+      "maxX": -75.3006647222222,
+      "maxY": 2.94317222222222
+    },
+    "area": 1.0085709877273299e-7
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10027,
+    "name": "PISO #27 - PISO #84 - Corredor-Escalera",
+    "type": "corridor",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3005852777778,
+      "minY": 2.94204305555556,
+      "maxX": -75.3002613888889,
+      "maxY": 2.94232694444444
+    },
+    "area": 9.19484567903887e-8
+  },
+  {
+    "file": "floor--9999.json",
+    "id": 118,
+    "type": "unit",
+    "bbox": {
+      "minX": -75.3009241666667,
+      "minY": 2.94230222222222,
+      "maxX": -75.3007286111111,
+      "maxY": 2.94273888888889
+    },
+    "area": 8.539259261551721e-8
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10040,
+    "name": "PISO #40 - PISO ANDEN #12 - ECONOMIA ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.3007502777778,
+      "minY": 2.94320833333333,
+      "maxX": -75.3006730555555,
+      "maxY": 2.94429138888889
+    },
+    "area": 8.363595686148469e-8
+  },
+  {
+    "file": "floor--9999.json",
+    "id": 92,
+    "type": "unit",
+    "bbox": {
+      "minX": -75.3013505555556,
+      "minY": 2.9443075,
+      "maxX": -75.3011072222222,
+      "maxY": 2.94458972222222
+    },
+    "area": 6.867407409267575e-8
+  },
+  {
+    "file": "floor-1.json",
+    "id": 10028,
+    "name": "PISO #28 - PISO ANDEN #1 - VICERECTORIA ",
+    "type": "unit",
+    "level_id": 1,
+    "bbox": {
+      "minX": -75.2987458333333,
+      "minY": 2.94151194444444,
+      "maxX": -75.2984686111111,
+      "maxY": 2.94175944444444
+    },
+    "area": 6.861249999323808e-8
+  },
+  {
+    "file": "floor--9999.json",
+    "id": 88,
+    "type": "unit",
+    "bbox": {
+      "minX": -75.300164067,
+      "minY": 2.9418659286,
+      "maxX": -75.2999150666,
+      "maxY": 2.94208044018
+    },
+    "area": 5.341346922540047e-8
+  }
+]

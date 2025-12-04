@@ -1,0 +1,19 @@
+/**
+ * Simplified POI type derived from GeoJSON Feature.
+ *
+ * While POIs are stored as GeoJSON Features for MapLibre layer rendering
+ *
+ * This flattened structure is used for:
+ * - Geocoding operations (translating POI to coordinates) because MiniSearch requires flat objects
+ * - Discovery panel state management
+ *
+ * Use this type instead of GeoJSON.Feature when working with search and UI components.
+ */
+
+export interface POI {
+  id: number | string; // Puede ser numérico o string (ej: "indoor-1-123")
+  name: string;
+  coordinates: GeoJSON.Position;
+  level_id?: number; // Piso/nivel del POI
+  // future properties will be added here
+}

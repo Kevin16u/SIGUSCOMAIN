@@ -1,0 +1,93 @@
+{
+  "id": 2,
+  "name": "Sample Building",
+  "description": "This is a sample building structure",
+  "address": "456 Sample Ave",
+  "location": {
+    "latitude": 45.7123,
+    "longitude": 3.1234
+  },
+  "indoor_map": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "name": "Main Hallway",
+          "feature_type": "corridor",
+          "level_id": 1,
+          "show": "true"
+        },
+        "geometry": {
+          "coordinates": [
+            [
+              [3.111, 45.758],
+              [3.1115, 45.758],
+              [3.1115, 45.7583],
+              [3.111, 45.7583],
+              [3.111, 45.758]
+            ]
+          ],
+          "type": "Polygon"
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "feature_type": "unit",
+          "show": "true"
+        },
+        "geometry": {
+          "coordinates": [
+            [
+              [3.1112, 45.7581],
+              [3.1113, 45.7581],
+              [3.1113, 45.7582],
+              [3.1112, 45.7582],
+              [3.1112, 45.7581]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "id": 101
+      }
+    ]
+  },
+  "indoor_routes": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [3.1111, 45.75805],
+            [3.11125, 45.75815]
+          ]
+        },
+        "properties": {}
+      }
+    ]
+  },
+  "pois": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "coordinates": [3.11125, 45.75815],
+          "type": "Point"
+        },
+        "properties": {
+          "id": 201,
+          "name": "Reception",
+          "type": "administrative",
+          "floor": 1
+        }
+      }
+    ]
+  },
+  "levels": null,
+  "costum_metadata": null,
+  "owner_id": null
+}

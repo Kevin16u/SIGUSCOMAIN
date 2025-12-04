@@ -1,0 +1,5631 @@
+{
+  "_comment": "ITEM #3 - NOMBRE VISIBLE EN EL MAPA",
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982429203,
+          2.94167761719
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10001,
+        "name": "Biblioteca Central",
+        "type": "library",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.299033,
+          2.9421081
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20000,
+        "name": "Rampa accesible",
+        "type": "rampa",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983336108,
+          2.94174579929
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10002,
+        "name": "Fotocopiadora",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2996144,
+          2.9422708
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 21000,
+        "name": "Escalera",
+        "type": "escalera",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981044444444,
+          2.94197166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10003,
+        "name": "Servicios medicos",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981861111111,
+          2.94195333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10004,
+        "name": "Oficinas - Bienestar",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29818,
+          2.942065
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10005,
+        "name": "CDEIP",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982675,
+          2.9419325
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10006,
+        "name": "Editorial",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982372222222,
+          2.94199555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10007,
+        "name": "Salas - -Bienestar",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982591666667,
+          2.9420825
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10008,
+        "name": "Lab. Saya",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986383333333,
+          2.94203083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10018,
+        "name": "Oficina 1",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985563888889,
+          2.94199444444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10019,
+        "name": "Oficina 2",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985025,
+          2.94198694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10020,
+        "name": "Oficina Liquidacion",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986269444444,
+          2.94198722222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10021,
+        "name": "Registro y Control",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983554086,
+          2.94242152539
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10022,
+        "name": "Baño M - Fac. Artes",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982116971,
+          2.94241891048
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 1023,
+        "name": "Baño F - Fac. Artes",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981487727,
+          2.94239502645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10025,
+        "name": "Laboratorio de Dibujo",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984195394,
+          2.94239616227
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10026,
+        "name": "Laboratorio de Escultura",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984195394,
+          2.94239616227
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10027,
+        "name": "Oficina 1 - Faclultad de Artes",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982228383,
+          2.94236698235
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10028,
+        "name": "Oficina 2 - Faclultad de Artes",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988486111111,
+          2.94208277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10029,
+        "name": "Aula 117",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988058333333,
+          2.94208277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10030,
+        "name": "Aula 115",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987625,
+          2.94208277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10031,
+        "name": "Aula 113",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75,
+          2987216666667,
+          2.94208277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10032,
+        "name": "Aula 4",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988925,
+          2.94204361111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10033,
+        "name": "Baño M - Fac. Educación",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988925,
+          2.94208611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10034,
+        "name": "Baño F - Fac. Educación",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985541666667,
+          2.9421675
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10035,
+        "name": "Laboratorio 1 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984872222222,
+          2.94217111111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10036,
+        "name": "Laboratorio 2 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984219444444,
+          2.94223277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10037,
+        "name": "Laboratorio 3 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984286111111,
+          2.94215777777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10038,
+        "name": "Oficina 1 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983980555556,
+          2.94215777777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10039,
+        "name": "Oficina 2 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985469444444,
+          2.94221694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10040,
+        "name": "Oficina 3 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985755555556,
+          2.942215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10041,
+        "name": "Oficina 4 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984872222222,
+          2.94221722222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10042,
+        "name": "Sala 1 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984872222222,
+          2.94219833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10043,
+        "name": "Sala 2 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984563888889,
+          2.94221527777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10044,
+        "name": "Sala 3 - Ciencias Básicas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990775,
+          2.94219333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10045,
+        "name": "Laboratorio IA - 140",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990152777778,
+          2.94219333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10046,
+        "name": "Aula 138",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989402777778,
+          2.94219333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10047,
+        "name": "Sala de Docentes Edu.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29892,
+          2.94225222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10048,
+        "name": "Serv. Generales 2",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988352777778,
+          2.94225222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10049,
+        "name": "Serv. Generales",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987486111111,
+          2.94225222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10050,
+        "name": "Almacen - Serv. Generales",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986927777778,
+          2.94225222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10051,
+        "name": "Aula 111",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989719444444,
+          2.94219333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10052,
+        "name": "Sala de Docentes 2 Edu.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993811111111,
+          2.9420875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10053,
+        "name": "Aula 163",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993397222222,
+          2.9420875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10054,
+        "name": "Aula 159",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992927777778,
+          2.9420875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10055,
+        "name": "Aula 157",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992466666667,
+          2.9420875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10056,
+        "name": "Aula 155",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992069444444,
+          2.9420875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10057,
+        "name": "Jefatura Antropologia",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989661111111,
+          2.94239694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10058,
+        "name": "Taller - Oficinas",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987380555556,
+          2.94239694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10059,
+        "name": "Oficinas Admin.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29911,
+          2.94240055555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10060,
+        "name": "Restaurante Docentes",
+        "type": "restaurant",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992941666667,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10061,
+        "name": "Aula 168 - Jaime Garzon",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993694444444,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10062,
+        "name": "Aula 170 - Jaime Garzon",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2994352777778,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10063,
+        "name": "Aula 172 - Jaime Garzon",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2995030555555,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10064,
+        "name": "Aula 174 - Jaime Garzon",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2995777777778,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10065,
+        "name": "Comunicacion TV - Jaime Garzon",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005919444444,
+          2.94234694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10066,
+        "name": "Sala 1 - Fac. Edu. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005425,
+          2.9423475
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10067,
+        "name": "Oficina 1 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3004908333333,
+          2.94234916666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10068,
+        "name": "Aula 176 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3004347222222,
+          2.94235055555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10069,
+        "name": "Aula 174 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3003761111111,
+          2.94235166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10070,
+        "name": "Aula 172 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3003022222222,
+          2.94235555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10071,
+        "name": "Aula Hibrida - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3002436111111,
+          2.94236277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10072,
+        "name": "Baño M - Fac. Ileusco",
+        "type": "bathroom",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3002377777778,
+          2.94229138888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10073,
+        "name": "Baño F - Fac. Ileusco",
+        "type": "bathroom",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3002619444444,
+          2.9422175
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10074,
+        "name": "Auditorio - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005966666667,
+          2.94229111111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10075,
+        "name": "Sala 2 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005905555556,
+          2.94223944444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10076,
+        "name": "Oficina 2 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.30057,
+          2.9421925
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10077,
+        "name": "Aula 5 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005538888889,
+          2.94214194444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10078,
+        "name": "Sala 3 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3004852777778,
+          2.94206388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10079,
+        "name": "Aula 6 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3004336111111,
+          2.94204194444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10080,
+        "name": "Aula 7 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3003691666667,
+          2.94201277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10081,
+        "name": "Sala 4 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3003411111111,
+          2.94208277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10082,
+        "name": "Oficina 3 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3005036111111,
+          2.94225694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10083,
+        "name": "Sala 5 - Fac. Ileusco",
+        "type": "",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986011111111,
+          2.9416375
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10085,
+        "name": "Vice academia",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990461111111,
+          2.9419975
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10086,
+        "name": "Oficina - Prof. Mat.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993167035,
+          2.94177421771
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10087,
+        "name": "Cafeteria Central",
+        "type": "coffee",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3000424121,
+          2.9419751515
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10088,
+        "name": "Restaurante La Venada",
+        "type": "restaurant",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2999585336,
+          2.94225490822
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10089,
+        "name": "Gimnasio",
+        "type": "gym",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993052777778,
+          2.94226611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10090,
+        "name": "Documento - Archivo",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2991533333333,
+          2.94220333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10091,
+        "name": "Sala Tri",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3012258333333,
+          2.94444083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10092,
+        "name": "Espacio Auditorio - Fac. Economia",
+        "type": "",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010397222222,
+          2.94456833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10093,
+        "name": "Oficina - Fac. Economia",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009558333333,
+          2.94455694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10094,
+        "name": "Baño - Fac. Eco.",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009033333333,
+          2.94455277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10095,
+        "name": "Aula 208 - Fac. Eco.",
+        "type": "",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008366666667,
+          2.94455444444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10096,
+        "name": "Aula 206 - Fac. Eco.",
+        "type": "",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007688888889,
+          2.94455583333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10097,
+        "name": "Aula 204 - Fac. Eco.",
+        "type": "",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007530555556,
+          2.94448527777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "10097B",
+        "name": "Aula 202 - Fac. Eco.",
+        "type": "",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007697222222,
+          2.94446166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10098,
+        "name": "Ofic. Emprendimiento - Fac. Economía",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007586111111,
+          2.94436611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10099,
+        "name": "Aula 33-105 - Fac. Eco.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008302777778,
+          2.9443625
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10100,
+        "name": "Aula 33-107 - Fac. Eco.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008966666667,
+          2.94436138888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10101,
+        "name": "Aula 33-109 - Fac. Eco.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009402777778,
+          2.94436166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10102,
+        "name": "Baño M - Fac. Eco.",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010655555556,
+          2.94293083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10103,
+        "name": "Lab. de Suelos",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010316666667,
+          2.94301027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10104,
+        "name": "Lab. Construcciones",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010063888889,
+          2.94307027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10105,
+        "name": "Lab. CPIP",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009866666667,
+          2.94311472222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10106,
+        "name": "Lab. Hidraulica",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009566666667,
+          2.94313611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10107,
+        "name": "Planta Bent. Cafe",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008925,
+          2.94313416666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10108,
+        "name": "Lab. Control Cal. Agro.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008086111111,
+          2.94313444444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10109,
+        "name": "Lab. Proc. Agro.",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006894444444,
+          2.943155
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10110,
+        "name": "Lab. Estructuras",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006872222222,
+          2.94311555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10111,
+        "name": "Baño M - Fac. Ing.",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006816666667,
+          2.943015
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10112,
+        "name": "Lab. Electronica",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006802777778,
+          2.94296722222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10113,
+        "name": "Baño H- Fac. Ing.",
+        "type": "bathroom",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.30068,
+          2.94292
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10114,
+        "name": "Lab. Geotecnia",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008208333333,
+          2.94294611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10115,
+        "name": "Lab. Microbiologia Cafe",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009044444444,
+          2.9429425
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10116,
+        "name": "Sala Analisis Sens. Cafe",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009527777778,
+          2.9429525
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10117,
+        "name": "Lab. Analisis Cafe",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008213888889,
+          2.94252916666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10118,
+        "name": "Gimnasio #2",
+        "type": "gym",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006713888889,
+          2.94261916666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10119,
+        "name": "Ofic. Profe. Edufisica",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3014180555556,
+          2.94473944444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10120,
+        "name": "Entrada - Economia",
+        "type": "entrance",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008052777778,
+          2.941945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10121,
+        "name": "Entrada - Ingeniera",
+        "type": "entrance",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2980222222222,
+          2.941884027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10122,
+        "name": "Entrada - Cra 1",
+        "type": "entrance",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990616666667,
+          2.94145583333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10123,
+        "name": "Entrada - Av. 26",
+        "type": "entrance",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010236111111,
+          2.94445277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10124,
+        "name": "Facultad de Economía",
+        "type": "college",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008522222222,
+          2.94303861111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10125,
+        "name": "Facultad de Ingenieria",
+        "type": "college",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3003855555556,
+          2.94221027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10126,
+        "name": "Facultad de Edu. Ileusco",
+        "type": "college",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990469444444,
+          2.94213722222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10127,
+        "name": "Facultad de Educación",
+        "type": "college",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29816361111111,
+          2.94200555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10128,
+        "name": "Bloque de Bienestar",
+        "type": "",
+        "floor": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982831743,
+          2.94240009573
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 10129,
+        "name": "Facultad de Artes",
+        "type": "college",
+        "floor": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2995402777778,
+          2.94227222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20001,
+        "name": "Programa de Psicologia",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.299475,
+          2.94226972222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20002,
+        "name": "Aula 264",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2994338888889,
+          2.94226611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20003,
+        "name": "Laboratorio de pruebas psicologicas",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993855555556,
+          2.94226777777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20004,
+        "name": "Laboratorio de procesos psicologicos",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2993163888889,
+          2.94226611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20005,
+        "name": "Aula 258",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992477777778,
+          2.94226388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20006,
+        "name": "Aula 256",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992047222222,
+          2.94226388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20007,
+        "name": "Aula 252",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2991525,
+          2.94226388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20008,
+        "name": "Aula 250- Cuartos del aseo y carnetizacion",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990961111111,
+          2.94218666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20009,
+        "name": "Aula 242",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990316666667,
+          2.94218666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20010,
+        "name": "Aula 238",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989766666667,
+          2.94218666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20011,
+        "name": "Aula 236",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29894,
+          2.94218666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20012,
+        "name": "Secretaria academica de lenguas extranjeras y jefatura del programa",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989330555556,
+          2.94226083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20013,
+        "name": "Maestria en educación para la inclusión",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988633333333,
+          2.94226027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20014,
+        "name": "Aula 226",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987886111111,
+          2.94226027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20015,
+        "name": "Especialización en estadistica",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987238888889,
+          2.94226027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20016,
+        "name": "Aula 220",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987238888889,
+          2.94221305555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20017,
+        "name": "Aula 222",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29935,
+          2.94212333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20018,
+        "name": "Oficina 1",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.299345,
+          2.94208055555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20019,
+        "name": "Aula 261- oficina en educación y cultaral de paz",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992794444444,
+          2.94208055555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20020,
+        "name": "Aula 259",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2992197222222,
+          2.94208055555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20021,
+        "name": "Aula 255",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29915,
+          2.94201194444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20022,
+        "name": "Oficina O-13-233B",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2991072222222,
+          2.94203166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20023,
+        "name": "Oficina P-13-235",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990766666667,
+          2.94203166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20024,
+        "name": "Oficina O-13-237",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990538888889,
+          2.94203583333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20025,
+        "name": "BAÑOS",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990219444444,
+          2.94203166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20026,
+        "name": "Programa de fisica oficina O-13-243",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989797222222,
+          2.94203166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20027,
+        "name": "Programa de biologia aplicada oficina O-13-245",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2991513888889,
+          2.94196611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20028,
+        "name": "Facultad de ciencias exactas y naturales oficina O-13-231",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2991091666667,
+          2.94196611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20029,
+        "name": "Facultad de ciencias exactas y naturales oficina P-13-229",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990661111111,
+          2.94196611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20030,
+        "name": "Oficina P-13-227",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2990225,
+          2.94196611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20031,
+        "name": "Oficina O-13-225",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989794444444,
+          2.94196555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20032,
+        "name": "Maestría en estudios interdisciplinarios de la complejidad Oficina 0-13-223",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2989386111111,
+          2.94196555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20033,
+        "name": "No hay nada",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988936111111,
+          2.94208972222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20034,
+        "name": "Baño 16",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988936111111,
+          2.9420525
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20035,
+        "name": "Baño 17",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988505555556,
+          2.94207027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20036,
+        "name": "Aula 217",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2988069444444,
+          2.94207027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20037,
+        "name": "Aula 215",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987633333333,
+          2.94207027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20038,
+        "name": "Aula 213",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987216666667,
+          2.94207027777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20039,
+        "name": "Aula 211",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986783333333,
+          2.94198416666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20040,
+        "name": "Aula 207",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986227777778,
+          2.94198416666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20041,
+        "name": "Laboratorio de idiomas- aula 205",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985611111111,
+          2.94198416666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20042,
+        "name": "Centro de recursos- aula 203",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985077777778,
+          2.94198416666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20043,
+        "name": "Biblioteca",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2980727777778,
+          2.94200944444445
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20044,
+        "name": "Aula 210",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2980669444444,
+          2.94192388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20045,
+        "name": "Sala Profesores",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981177777778,
+          2.94192388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20046,
+        "name": "Aula Multimedia",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981541666667,
+          2.94193111111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20047,
+        "name": "Baños",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982588888889,
+          2.94193111111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20048,
+        "name": "Baños",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982972222222,
+          2.9419275
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20049,
+        "name": "Emisora 89.7 FM",
+        "type": "radio_station",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983655555556,
+          2.94181472222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20050,
+        "name": "Control Interno",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983408333333,
+          2.94176972222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20051,
+        "name": "Procesos Técnicos",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983411111111,
+          2.94172277777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20052,
+        "name": "Dirección",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982972222222,
+          2.94177944444445
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20053,
+        "name": "Oficina",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982538888889,
+          2.94177555555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20054,
+        "name": "Secretaría",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29821,
+          2.94177444444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20055,
+        "name": "Secretaría",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2980480555556,
+          2.94178111111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20056,
+        "name": "Baños",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982488888889,
+          2.94168527777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20057,
+        "name": "Biblioteca",
+        "type": "library",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2980497222222,
+          2.94188805555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20058,
+        "name": "Baños",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2984327777778,
+          2.94239166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20059,
+        "name": "Aula 204 (Ceramica)",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983588888889,
+          2.94237222222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20060,
+        "name": "Licenciatura Educación Artistica y Cultural",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983730555556,
+          2.94241083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20061,
+        "name": "Baños Mujeres",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983388888889,
+          2.94241083333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20062,
+        "name": "Baños Hombres",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2983583333333,
+          2.94241805555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20063,
+        "name": "Cuarto Servicio",
+        "type": "service",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29821,
+          2.94237638888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20064,
+        "name": "Sala Profesores",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2981366666667,
+          2.94239527777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20065,
+        "name": "Aula 201 (Informática)",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2987436111111,
+          2.9417225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20070,
+        "name": "Decanatura Facultad Ciencias Jurídicas",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986075,
+          2.94169777777778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20071,
+        "name": "Maestría Derecho Constitucional",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.29853,
+          2.94166944444445
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20072,
+        "name": "Vice-Académica",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2985988888889,
+          2.94160638888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20073,
+        "name": "CTIC",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2986763888889,
+          2.94163333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20074,
+        "name": "Baños",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010772222222,
+          2.94289944444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20110,
+        "name": "Laboratorio Crudos-Derivados",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010480555556,
+          2.94296305555556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20111,
+        "name": "Laboratorio Rocas",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3010297222222,
+          2.94301472222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20112,
+        "name": "Laboratorio Pruebas Especiales",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009997222222,
+          2.94307972222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20113,
+        "name": "Laboratorio Pruebas",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008944444444,
+          2.9431225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20114,
+        "name": "Laboratorio Lodos",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008105555556,
+          2.94312888888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20115,
+        "name": "Laboratorio Yacimientos",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007388888889,
+          2.94313
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20116,
+        "name": "Sala Profesores Agrícola",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006947222222,
+          2.94312972222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20117,
+        "name": "Decanatura Ingeniería",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006827777778,
+          2.94301361111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20118,
+        "name": "Sala",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3006866666667,
+          2.94294694444444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20119,
+        "name": "Programa Ingeniería Agrícola - Petróleos",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007380555556,
+          2.94293583333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20120,
+        "name": "Sala Profesores Agrícola",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3007877777778,
+          2.94292611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20121,
+        "name": "Museo Geológico",
+        "type": "museum",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3008458333333,
+          2.94292611111111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20122,
+        "name": "Laboratorio Geomática",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009063888889,
+          2.94292722222222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20123,
+        "name": "Laboratorio Gas",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009597222222,
+          2.9429425
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20124,
+        "name": "Laboratorio Topografía",
+        "type": "laboratory",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.3009686111111,
+          2.94288666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20125,
+        "name": "Oficina EFIT",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -75.2982077777778,
+          2.942015
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": 20126,
+        "name": "Auditorio Olga Tony",
+        "type": "auditorium",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005961111111,
+          2.9423475
+        ]
+      },
+      "properties": {
+        "id": 21001,
+        "name": "Oficina Profesores",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005433333333,
+          2.9423475
+        ]
+      },
+      "properties": {
+        "id": 21002,
+        "name": "Oficina Profesores",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3004991666667,
+          2.9423475
+        ]
+      },
+      "properties": {
+        "id": 21003,
+        "name": "Aula 276",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3004402777778,
+          2.9423475
+        ]
+      },
+      "properties": {
+        "id": 21004,
+        "name": "Aula 274",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3003744444444,
+          2.94235472222222
+        ]
+      },
+      "properties": {
+        "id": 21005,
+        "name": "Aula 272",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3002988888889,
+          2.94235555555556
+        ]
+      },
+      "properties": {
+        "id": 21006,
+        "name": "Aula 270",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3002405555555,
+          2.94235305555556
+        ]
+      },
+      "properties": {
+        "id": 21007,
+        "name": "268",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3002419444444,
+          2.9422925
+        ]
+      },
+      "properties": {
+        "id": 21008,
+        "name": "266",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3006022222222,
+          2.94229083333333
+        ]
+      },
+      "properties": {
+        "id": 21009,
+        "name": "Maestría Educación Física",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005930555556,
+          2.94223861111111
+        ]
+      },
+      "properties": {
+        "id": 21010,
+        "name": "Sala Juntas",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005747222222,
+          2.94219777777778
+        ]
+      },
+      "properties": {
+        "id": 21011,
+        "name": "Oficina Profesores",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005575,
+          2.94214416666667
+        ]
+      },
+      "properties": {
+        "id": 21012,
+        "name": "Aula",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005236111111,
+          2.94210611111111
+        ]
+      },
+      "properties": {
+        "id": 21013,
+        "name": "Biblioteca Matemáticas",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3004897222222,
+          2.94206916666667
+        ]
+      },
+      "properties": {
+        "id": 21014,
+        "name": "Laboratorio Matemáticas",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3004383333333,
+          2.94203888888889
+        ]
+      },
+      "properties": {
+        "id": 21015,
+        "name": "Aula 205",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3003763888889,
+          2.94200722222222
+        ]
+      },
+      "properties": {
+        "id": 21016,
+        "name": "Sala Profesores",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3003541666667,
+          2.94204222222222
+        ]
+      },
+      "properties": {
+        "id": 21017,
+        "name": "Sala Juntas",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30034,
+          2.94208694444444
+        ]
+      },
+      "properties": {
+        "id": 21018,
+        "name": "Jefatura Prog. Ciencias Sociales",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3003741666667,
+          2.94210694444444
+        ]
+      },
+      "properties": {
+        "id": 21019,
+        "name": "Oficina Educacióm",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3003861111111,
+          2.94213861111111
+        ]
+      },
+      "properties": {
+        "id": 21020,
+        "name": "Baño",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3004675,
+          2.94223083333333
+        ]
+      },
+      "properties": {
+        "id": 21021,
+        "name": "Baño",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3005038888889,
+          2.94225777777778
+        ]
+      },
+      "properties": {
+        "id": 21022,
+        "name": "Baño Estudiantes",
+        "type": "bathroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30104972222222,
+          2.94459
+        ]
+      },
+      "properties": {
+        "id": 30001,
+        "name": "Oficina Profesores",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30089638888889,
+          2.944608055555556
+        ]
+      },
+      "properties": {
+        "id": 30002,
+        "name": "Aula_33_312",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3008161111111,
+          2.944613888888889
+        ]
+      },
+      "properties": {
+        "id": 30003,
+        "name": "Aula_33_308",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.300815,
+          2.9445441666666667
+        ]
+      },
+      "properties": {
+        "id": 30004,
+        "name": "Aula_33_306",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30073805555556,
+          2.9446033333333337
+        ]
+      },
+      "properties": {
+        "id": 30005,
+        "name": "POSGRADOS",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29938805555555,
+          2.942126944444445
+        ]
+      },
+      "properties": {
+        "id": 30006,
+        "name": "OFICINA_363_ING_SOFTWARE",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29915249999999,
+          2.942101388888889
+        ]
+      },
+      "properties": {
+        "id": 30007,
+        "name": "OFICINA_ASPU_353",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30086388888888,
+          2.943165277777778
+        ]
+      },
+      "properties": {
+        "id": 30008,
+        "name": "OF_OBRAS_CIVILES",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30071583333333,
+          2.943173888888889
+        ]
+      },
+      "properties": {
+        "id": 30009,
+        "name": "OF_PROFESORES_PETROLEOS",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30096333333333,
+          2.9429683333333334
+        ]
+      },
+      "properties": {
+        "id": 30010,
+        "name": "OF_PSICOLOGIA",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30094138888889,
+          2.9428980555555557
+        ]
+      },
+      "properties": {
+        "id": 30011,
+        "name": "OF_ING_CIVIL",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30073333333333,
+          2.9445
+        ]
+      },
+      "properties": {
+        "id": 30012,
+        "name": "Oficina (piso 3)",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29839638888889,
+          2.9424436111111114
+        ]
+      },
+      "properties": {
+        "id": 30013,
+        "name": "AULA_301",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29832,
+          2.9423986111111113
+        ]
+      },
+      "properties": {
+        "id": 30014,
+        "name": "AULA_302",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29831972222222,
+          2.9423855555555556
+        ]
+      },
+      "properties": {
+        "id": 30015,
+        "name": "AULA_303",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29824833333333,
+          2.9423866666666667
+        ]
+      },
+      "properties": {
+        "id": 30016,
+        "name": "AULA_304",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29817333333334,
+          2.942420277777778
+        ]
+      },
+      "properties": {
+        "id": 30017,
+        "name": "AULA_305",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29945277777777,
+          2.942308055555556
+        ]
+      },
+      "properties": {
+        "id": 30018,
+        "name": "AULA_362",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29926777777777,
+          2.9423061111111113
+        ]
+      },
+      "properties": {
+        "id": 30019,
+        "name": "AULA_354",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29918166666667,
+          2.942305
+        ]
+      },
+      "properties": {
+        "id": 30020,
+        "name": "AULA_352",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29912694444444,
+          2.9422247222222224
+        ]
+      },
+      "properties": {
+        "id": 30021,
+        "name": "AULA_342",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29904055555555,
+          2.942224166666667
+        ]
+      },
+      "properties": {
+        "id": 30022,
+        "name": "AULA_340",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29904055555555,
+          2.942224166666667
+        ]
+      },
+      "properties": {
+        "id": 30023,
+        "name": "AULA_338",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29899777777777,
+          2.942224166666667
+        ]
+      },
+      "properties": {
+        "id": 30024,
+        "name": "AULA_336",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895333333333,
+          2.942301388888889
+        ]
+      },
+      "properties": {
+        "id": 30025,
+        "name": "AULA_330",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29885277777778,
+          2.9423008333333334
+        ]
+      },
+      "properties": {
+        "id": 30026,
+        "name": "AULA_326",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29876666666667,
+          2.942299166666667
+        ]
+      },
+      "properties": {
+        "id": 30027,
+        "name": "AULA_320",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29938805555555,
+          2.9421047222222225
+        ]
+      },
+      "properties": {
+        "id": 30028,
+        "name": "AULA_361",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29930194444444,
+          2.9421041666666667
+        ]
+      },
+      "properties": {
+        "id": 30029,
+        "name": "AULA_359",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29925916666666,
+          2.9421033333333337
+        ]
+      },
+      "properties": {
+        "id": 30030,
+        "name": "AULA_355",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2988725,
+          2.9420988888888893
+        ]
+      },
+      "properties": {
+        "id": 30031,
+        "name": "AULA_317",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30099583333333,
+          2.9445044444444446
+        ]
+      },
+      "properties": {
+        "id": 30032,
+        "name": "CUARTO DE SERVICIOS",
+        "type": "service",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30096638888888,
+          2.9443988888888892
+        ]
+      },
+      "properties": {
+        "id": 30033,
+        "name": "BAÑO SERVICIOS",
+        "type": "bathroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30096694444444,
+          2.9444186111111113
+        ]
+      },
+      "properties": {
+        "id": 30034,
+        "name": "SALA_5",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30088638888888,
+          2.944420277777778
+        ]
+      },
+      "properties": {
+        "id": 30035,
+        "name": "SALA_1",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3007261111111,
+          2.9444094444444446
+        ]
+      },
+      "properties": {
+        "id": 30036,
+        "name": "CENTRO_STEMT",
+        "type": "room",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3008825,
+          2.9443519444444446
+        ]
+      },
+      "properties": {
+        "id": 30037,
+        "name": "SALA_2",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3009611111111,
+          2.94431
+        ]
+      },
+      "properties": {
+        "id": 30038,
+        "name": "SALA_4",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3009611111111,
+          2.94431
+        ]
+      },
+      "properties": {
+        "id": 30039,
+        "name": "SERVICIO",
+        "type": "service",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29949611111111,
+          2.9423094444444446
+        ]
+      },
+      "properties": {
+        "id": 30040,
+        "name": "SALA DOCENTES CIENCIAS POLITICAS",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29933166666666,
+          2.9423069444444447
+        ]
+      },
+      "properties": {
+        "id": 30041,
+        "name": "SALA DOCENTES ING. SOFTWARE_360",
+        "type": "classroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29912333333333,
+          2.942304444444445
+        ]
+      },
+      "properties": {
+        "id": 30042,
+        "name": "CUARTO_ASEO",
+        "type": "service",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895527777778,
+          2.9422236111111113
+        ]
+      },
+      "properties": {
+        "id": 30043,
+        "name": "SINTRA_UNICOL",
+        "type": "room",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29867,
+          2.9422197222222226
+        ]
+      },
+      "properties": {
+        "id": 30044,
+        "name": "O_318(ESP. EN DERECHO ADMIN.)",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29878555555555,
+          2.942098055555556
+        ]
+      },
+      "properties": {
+        "id": 30045,
+        "name": "LAB_ING.SOFTWARE_KVAR_L-313",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29874305555555,
+          2.942096666666667
+        ]
+      },
+      "properties": {
+        "id": 30046,
+        "name": "LAB_MULTIMEDIA",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29870166666666,
+          2.9420836111111113
+        ]
+      },
+      "properties": {
+        "id": 30047,
+        "name": "MANTENIMIENTO_DE_EQUIPOS_DE_COMPUTACION",
+        "type": "service",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30110972222222,
+          2.942908611111111
+        ]
+      },
+      "properties": {
+        "id": 30048,
+        "name": "ALMACEN_ELECTRONICA",
+        "type": "storage",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30109638888888,
+          2.9429422222222223
+        ]
+      },
+      "properties": {
+        "id": 30049,
+        "name": "LAB. BASICA_I_325",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30106833333333,
+          2.9430108333333336
+        ]
+      },
+      "properties": {
+        "id": 30050,
+        "name": "LAB. AGUA",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30105472222222,
+          2.9430458333333336
+        ]
+      },
+      "properties": {
+        "id": 30051,
+        "name": "LAB_FISICOQUIMICA",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30103111111112,
+          2.9431044444444447
+        ]
+      },
+      "properties": {
+        "id": 30052,
+        "name": "AUDITORIO_AMBIENTAL_333",
+        "type": "auditorium",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30101027777778,
+          2.9431575
+        ]
+      },
+      "properties": {
+        "id": 30053,
+        "name": "LAB. BASICA II_335",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30089749999999,
+          2.943163055555556
+        ]
+      },
+      "properties": {
+        "id": 30054,
+        "name": "OF. MAESTRIA AMBIENTAL",
+        "type": "office",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30081972222222,
+          2.943168888888889
+        ]
+      },
+      "properties": {
+        "id": 30055,
+        "name": "LAB_DISEÑO_324",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30077638888889,
+          2.9431711111111114
+        ]
+      },
+      "properties": {
+        "id": 30056,
+        "name": "LAB_SIMULACION_322",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30070972222222,
+          2.942911666666667
+        ]
+      },
+      "properties": {
+        "id": 30057,
+        "name": "BAÑOS 2",
+        "type": "bathroom",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30077361111111,
+          2.942887777777778
+        ]
+      },
+      "properties": {
+        "id": 30058,
+        "name": "LAB_INFORMATICA",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30082916666666,
+          2.942884166666667
+        ]
+      },
+      "properties": {
+        "id": 30059,
+        "name": "LAB_COMUNICACIONES",
+        "type": "lab",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30088527777778,
+          2.9428808333333336
+        ]
+      },
+      "properties": {
+        "id": 30060,
+        "name": "AUDITORIO",
+        "type": "auditorium",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3007775,
+          2.9430147222222223
+        ]
+      },
+      "properties": {
+        "id": 30061,
+        "name": "VACIO",
+        "type": "room",
+        "floor": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2994966666667,
+          2.94230833333333
+        ]
+      },
+      "properties": {
+        "id": 30062,
+        "name": "Oficina A",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2994538888889,
+          2.9423075
+        ]
+      },
+      "properties": {
+        "id": 30063,
+        "name": "Aula B",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2994116666667,
+          2.94230666666667
+        ]
+      },
+      "properties": {
+        "id": 30064,
+        "name": "Aula C",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2993544444444,
+          2.94230583333333
+        ]
+      },
+      "properties": {
+        "id": 30065,
+        "name": "Aula D",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2992680555556,
+          2.94230555555556
+        ]
+      },
+      "properties": {
+        "id": 30066,
+        "name": "Aula E",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2992252777778,
+          2.94230444444444
+        ]
+      },
+      "properties": {
+        "id": 30067,
+        "name": "Aula F",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2991819444444,
+          2.94230388888889
+        ]
+      },
+      "properties": {
+        "id": 30068,
+        "name": "Aula G",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29906166666666,
+          2.9422269444444447
+        ]
+      },
+      "properties": {
+        "id": 30069,
+        "name": "Aula I",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29899694444444,
+          2.9422269444444447
+        ]
+      },
+      "properties": {
+        "id": 30070,
+        "name": "Aula J",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895416666666,
+          2.942226666666667
+        ]
+      },
+      "properties": {
+        "id": 30071,
+        "name": "Aula K",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29892333333333,
+          2.9422258333333335
+        ]
+      },
+      "properties": {
+        "id": 30072,
+        "name": "Oficina L",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895277777777,
+          2.942299166666667
+        ]
+      },
+      "properties": {
+        "id": 30073,
+        "name": "Oficina M",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29881055555555,
+          2.942298055555556
+        ]
+      },
+      "properties": {
+        "id": 30074,
+        "name": "Aula N",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29876694444444,
+          2.9422975000000005
+        ]
+      },
+      "properties": {
+        "id": 30075,
+        "name": "Aula O",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29866833333332,
+          2.9422963888888893
+        ]
+      },
+      "properties": {
+        "id": 30076,
+        "name": "Aula P",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29866861111111,
+          2.942222777777778
+        ]
+      },
+      "properties": {
+        "id": 30077,
+        "name": "Oficina Q",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29931583333334,
+          2.942114166666667
+        ]
+      },
+      "properties": {
+        "id": 30078,
+        "name": "Aula 1",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29925694444444,
+          2.942114166666667
+        ]
+      },
+      "properties": {
+        "id": 30079,
+        "name": "Aula 2",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29917,
+          2.942112777777778
+        ]
+      },
+      "properties": {
+        "id": 30080,
+        "name": "Aula 3",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29912916666666,
+          2.9420108333333337
+        ]
+      },
+      "properties": {
+        "id": 30081,
+        "name": "Oficina 4",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29908527777778,
+          2.942059444444445
+        ]
+      },
+      "properties": {
+        "id": 30082,
+        "name": "Oficina 5",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29906388888888,
+          2.942058888888889
+        ]
+      },
+      "properties": {
+        "id": 30083,
+        "name": "Oficina 6",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2989986111111,
+          2.9420572222222225
+        ]
+      },
+      "properties": {
+        "id": 30084,
+        "name": "Oficina 8",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895611111111,
+          2.942056388888889
+        ]
+      },
+      "properties": {
+        "id": 30085,
+        "name": "Oficina 9",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29913083333334,
+          2.9419908333333336
+        ]
+      },
+      "properties": {
+        "id": 30086,
+        "name": "Oficina 10",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29911972222222,
+          2.941990277777778
+        ]
+      },
+      "properties": {
+        "id": 30087,
+        "name": "Oficina 11",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29904305555556,
+          2.94199
+        ]
+      },
+      "properties": {
+        "id": 30088,
+        "name": "Oficina 12",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29900055555555,
+          2.941988888888889
+        ]
+      },
+      "properties": {
+        "id": 30089,
+        "name": "Oficina 13",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29895722222221,
+          2.9419883333333336
+        ]
+      },
+      "properties": {
+        "id": 30090,
+        "name": "Oficina 14",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29891555555555,
+          2.941986944444445
+        ]
+      },
+      "properties": {
+        "id": 30091,
+        "name": "Oficina 15",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29882611111111,
+          2.942107777777778
+        ]
+      },
+      "properties": {
+        "id": 30092,
+        "name": "Aula 18",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29878333333333,
+          2.942107777777778
+        ]
+      },
+      "properties": {
+        "id": 30093,
+        "name": "Aula 19",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29874083333333,
+          2.9421069444444448
+        ]
+      },
+      "properties": {
+        "id": 30094,
+        "name": "Aula 20",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2986988888889,
+          2.9421058333333336
+        ]
+      },
+      "properties": {
+        "id": 30095,
+        "name": "Aula 21",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.298655,
+          2.9420311111111115
+        ]
+      },
+      "properties": {
+        "id": 30096,
+        "name": "Aula 22",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29859138888888,
+          2.9420300000000004
+        ]
+      },
+      "properties": {
+        "id": 30097,
+        "name": "Aula 23",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2985586111111,
+          2.9420311111111115
+        ]
+      },
+      "properties": {
+        "id": 30098,
+        "name": "Aula 24",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29855777777777,
+          2.942051666666667
+        ]
+      },
+      "properties": {
+        "id": 30099,
+        "name": "Aula 25",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30133388888889,
+          2.944525277777778
+        ]
+      },
+      "properties": {
+        "id": 30100,
+        "name": "Espacio Auditorio",
+        "type": "auditorium",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30087444444445,
+          2.944596666666667
+        ]
+      },
+      "properties": {
+        "id": 30101,
+        "name": "Aula 208",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30080749999999,
+          2.944598888888889
+        ]
+      },
+      "properties": {
+        "id": 30102,
+        "name": "Aula 206",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30073861111111,
+          2.944601944444445
+        ]
+      },
+      "properties": {
+        "id": 30103,
+        "name": "Aula 204",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30073444444444,
+          2.9445138888888893
+        ]
+      },
+      "properties": {
+        "id": 30104,
+        "name": "Aula 202",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30073194444444,
+          2.9444616666666668
+        ]
+      },
+      "properties": {
+        "id": 30105,
+        "name": "Aula 201",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30077944444444,
+          2.9444075
+        ]
+      },
+      "properties": {
+        "id": 30106,
+        "name": "Aula 203",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30099777777778,
+          2.944351666666667
+        ]
+      },
+      "properties": {
+        "id": 30107,
+        "name": "Sala Estudio",
+        "type": "classroom",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29853083333333,
+          2.9422322222222226
+        ]
+      },
+      "properties": {
+        "id": 30108,
+        "name": "Oficina Laboratorio Física",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29853083333333,
+          2.9422069444444445
+        ]
+      },
+      "properties": {
+        "id": 30109,
+        "name": "Laboratorio Termodinámica",
+        "type": "lab",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29849972222222,
+          2.9422072222222226
+        ]
+      },
+      "properties": {
+        "id": 30110,
+        "name": "Laboratorio Mecánica",
+        "type": "lab",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29837777777777,
+          2.9422419444444445
+        ]
+      },
+      "properties": {
+        "id": 30111,
+        "name": "Laboratorio Física Moderna",
+        "type": "lab",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.29843166666666,
+          2.9422061111111115
+        ]
+      },
+      "properties": {
+        "id": 30112,
+        "name": "Laboratorio Electrónica",
+        "type": "lab",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2991241666667,
+          2.94230416666667
+        ]
+      },
+      "properties": {
+        "id": 30113,
+        "name": "Servicios",
+        "type": "service",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2990425,
+          2.942058055555556
+        ]
+      },
+      "properties": {
+        "id": 30114,
+        "name": "Servicios 7",
+        "type": "service",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.30066666666666,
+          2.9429997222222224
+        ]
+      },
+      "properties": {
+        "id": 30115,
+        "name": "Programa Ingeniería Agrícola - Petroleos",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.298445,
+          2.9422305555555557
+        ]
+      },
+      "properties": {
+        "id": 30116,
+        "name": "Archivo",
+        "type": "office",
+        "floor": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3006861111111,
+          2.94240027777778
+        ]
+      },
+      "properties": {
+        "id": 30117,
+        "name": "PISO #34 - PISO ANDEN #7 - FAC. EDUCACION - ILEUSCO",
+        "type": "unit",
+        "floor": [
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}
