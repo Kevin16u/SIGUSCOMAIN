@@ -1,4 +1,5 @@
 import { CustomLayerInterface, Map } from "maplibre-gl";
+import maplibregl from "maplibre-gl";
 
 export default class POIsLayer implements CustomLayerInterface {
   id: string = "pois";
@@ -328,21 +329,85 @@ export default class POIsLayer implements CustomLayerInterface {
   }
 
   setFloorLevel(level: number) {
-    if (!this.map || !this.POIs) return;
+    if (!this.map || !this.POIs) {
+      console.warn(`[DEBUG POIsLayer] setFloorLevel(${level}): map o POIs no disponibles`);
+      return;
+    }
 
     const source = this.map.getSource("pois") as maplibregl.GeoJSONSource;
-    const filteredFeatures = (
-      this.POIs as GeoJSON.FeatureCollection
-    ).features.filter((feature: GeoJSON.Feature) => {
-      const raw = feature.properties?.floor;
-      if (raw === undefined || raw === null) return false;
-      // soportar number, string, o array de numbers/strings
-      if (Array.isArray(raw)) {
-        return raw.map((r) => Number(r)).some((n) => n === level);
-      }
-      const n = Number(raw);
-      return !Number.isNaN(n) && n === level;
-    });
+    if (!source) {
+      console.warn(`[DEBUG POIsLayer] setFloorLevel(${level}): source 'pois' no encontrado`);
+      return;
+    }
+
+    const allFeatures = (this.POIs as GeoJSON.FeatureCollection).features;
+    
+    // Normalizar y filtrar features, asegurando que todos tengan level_id
+    const filteredFeatures = allFeatures
+      .map((feature: GeoJSON.Feature) => {
+        const props = feature.properties || {};
+        
+        // Intentar múltiples campos para obtener el piso
+        let raw = props.floor ?? props.piso ?? props.Floor ?? props.level_id ?? props.Level;
+        
+        if (raw === undefined || raw === null) {
+          console.warn(`[DEBUG POIsLayer Piso${level}] Feature sin floor:`, {
+            name: props.name,
+            id: props.id,
+            allProps: Object.keys(props)
+          });
+          return null;
+        }
+        
+        // Normalizar a número
+        let normalizedLevel: number | null = null;
+        
+        if (Array.isArray(raw)) {
+          const numArray = raw.map((r) => Number(r)).filter((n) => !Number.isNaN(n));
+          if (numArray.length > 0) {
+            // Si el nivel actual está en el array, usarlo; si no, usar el primero
+            normalizedLevel = numArray.includes(level) ? level : numArray[0];
+          }
+        } else {
+          const n = Number(raw);
+          if (!Number.isNaN(n)) {
+            normalizedLevel = n;
+          }
+        }
+        
+        if (normalizedLevel === null) {
+          console.warn(`[DEBUG POIsLayer Piso${level}] Feature con floor inválido:`, {
+            name: props.name,
+            id: props.id,
+            rawFloor: raw,
+            type: typeof raw
+          });
+          return null;
+        }
+        
+        // Filtrar solo los que coinciden con el nivel actual
+        if (normalizedLevel !== level) {
+          return null;
+        }
+        
+        // Crear feature normalizado con level_id garantizado
+        return {
+          ...feature,
+          properties: {
+            ...props,
+            floor: normalizedLevel,
+            level_id: normalizedLevel, // 🔥 Garantizar level_id
+            piso: normalizedLevel, // 🔥 También agregar piso normalizado
+          }
+        };
+      })
+      .filter((f): f is GeoJSON.Feature => f !== null);
+
+    console.log(`[DEBUG POIsLayer Piso${level}] Filtrado: ${filteredFeatures.length}/${allFeatures.length} features`);
+    
+    if (filteredFeatures.length === 0 && allFeatures.length > 0) {
+      console.warn(`[DEBUG POIsLayer Piso${level}] ⚠️ No se encontraron POIs para el piso ${level}. Verificar que los POIs tengan floor=${level}`);
+    }
 
     source.setData({
       type: "FeatureCollection",
